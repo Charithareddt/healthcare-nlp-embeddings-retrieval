@@ -16,7 +16,5 @@ pip install -r requirements.txt
 python -m src.generate_data
 python -m src.train_classifier
 python -m src.embed_retrieve
-# Data disclaimer
-All data in this repository is fully synthetic and created for demonstration purposes only.  
-No patient data, PHI, or proprietary employer information is used.
+
 
